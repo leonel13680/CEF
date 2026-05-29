@@ -50,11 +50,11 @@ public class contrasena extends HttpServlet {
 			// 4️⃣ ELEGIR TABLA SEGÚN TIPO
 			if (tipo.equals("alumno")) {
 
-				sql = "UPDATE alumnos and SET contrasena = ? and WHERE gmail = ?";
+				sql = "UPDATE alumnos " + "SET contrasena = ? " + "WHERE gmail = ?";
 
 			} else if (tipo.equals("profesor")) {
 
-				sql = "UPDATE profesor and SET contrasena = ? " + "WHERE gmail = ?";
+				sql = "UPDATE profesor " + "SET contrasena = ? " + "WHERE gmail = ?";
 			}
 
 			PreparedStatement ps = con.prepareStatement(sql);
