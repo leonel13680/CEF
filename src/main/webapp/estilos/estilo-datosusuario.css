@@ -1,0 +1,166 @@
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ff4b5c, #333333);
+            color: white;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* ----- LOGOS ----- */
+        .logo, .logo-right {
+            position: absolute;
+            top: 0;
+            width: 200px;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .logo-right {
+            right: 0;
+            width: 330px;
+        }
+
+        /* ----- FORMULARIO ----- */
+        .main-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-grow: 1;
+            padding: 80px 20px;
+        }
+
+        .container {
+            background-color: rgba(0, 0, 0, 0.6);
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            max-width: 500px;
+            width: 100%;
+            box-shadow: 0 0 20px rgba(0,0,0,0.4);
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        label {
+            text-align: left;
+            margin: 10px 0 5px;
+            font-weight: 500;
+        }
+
+        input[type="text"],
+        input[type="email"] {
+            padding: 10px 15px;
+            border-radius: 8px;
+            border: none;
+            margin-bottom: 15px;
+            font-size: 1em;
+            font-family: 'Poppins', sans-serif;
+            outline: none;
+        }
+
+        input:focus {
+            border: 2px solid #ff4b5c;
+        }
+
+        .button {
+            background: linear-gradient(145deg, #b12432, #931618);
+            color: white;
+            padding: 12px 30px;
+            font-size: 1.1em;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .button:hover {
+            background: linear-gradient(145deg, #f50e12, #611018);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        /* ----- FOOTER ----- */
+        .footer {
+            background-color: rgba(41, 0, 0, 0.8);
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            width: 100%;
+            border-top: 1px solid #fff;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer .social-icons {
+            margin: 10px 0;
+        }
+
+        .footer .social-icons a {
+            color: #ff4b5c;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 1.3em;
+            transition: color 0.3s;
+        }
+
+        .footer .social-icons a:hover {
+            color: #ffffff;
+        }
+
+        .instituto {
+            margin-top: 10px;
+            font-size: 0.9em;
+            color: #ccc;
+        }
+
+        /* ----- RESPONSIVE ----- */
+        @media (max-width: 768px) {
+            .logo, .logo-right {
+                width: 120px;
+                top: 10px;
+            }
+
+            .container {
+                padding: 30px;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .logo, .logo-right {
+                width: 100px;
+                top: 20px;
+            }
+
+            input[type="text"],
+            input[type="email"] {
+                font-size: 0.95em;
+            }
+
+            .button {
+                padding: 10px 25px;
+                font-size: 1em;
+            }
+        }

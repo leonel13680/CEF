@@ -1,0 +1,190 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ff4b5c, #333333);
+    color: white;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ----- HEADER ----- */
+header {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.logo, .logo-right {
+    position: absolute;
+    top: 0;
+    width: 200px;
+    height: auto;
+    object-fit: contain;
+}
+
+.logo-right {
+    right: 0;
+    width: 330px;
+}
+
+/* ----- SECCIONES ----- */
+.info-section,
+.porque-existe {
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 10px;
+    margin-top: 60px;
+    position: relative;
+    z-index: 1;
+}
+
+.info-section {
+    background-color: rgba(85, 28, 28, 0.6);
+}
+
+.porque-existe {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+h1, h2 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1.2em;
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+/* ----- BOTONES ----- */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.button {
+    background: linear-gradient(145deg, #b12432, #931618);
+    color: white;
+    padding: 15px 35px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.button:hover {
+    background: linear-gradient(145deg, #f50e12, #611018);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* ----- FOOTER ----- */
+.footer {
+    background-color: rgba(41, 0, 0, 0.8);
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    width: 100%;
+    border-top: 1px solid #fff;
+    margin-top: auto;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer .social-icons {
+    margin: 10px 0;
+}
+
+.footer .social-icons a {
+    color: #ff4b5c;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 1.5em;
+    transition: color 0.3s;
+}
+
+.footer .social-icons a:hover {
+    color: #ffffff;
+}
+
+.instituto {
+    margin-top: 10px;
+    font-size: 0.9em;
+    color: #ccc;
+}
+
+/* ----- IMÁGENES ----- */
+.images {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 50px 0;
+    flex-wrap: wrap;
+}
+
+.image {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* ----- RESPONSIVE ----- */
+@media (max-width: 768px) {
+    .logo, .logo-right {
+        width: 120px;
+        top: 10px;
+    }
+
+    h1 {
+        font-size: 2.2em;
+    }
+
+    p {
+        font-size: 1.1em;
+    }
+
+    .button {
+        padding: 12px 30px;
+        font-size: 1.1em;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo, .logo-right {
+        top: 20px;
+        width: 100px;
+    }
+
+    h1 {
+        font-size: 1.8em;
+    }
+
+    p {
+        font-size: 1em;
+    }
+
+    .button {
+        padding: 10px 25px;
+        font-size: 1em;
+    }
+
+    .footer .social-icons a {
+        font-size: 1.3em;
+    }
+}
